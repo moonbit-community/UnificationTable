@@ -1,9 +1,10 @@
 ///|
 /// Undo logs for tracking changes in a data structure.
+#derive(Debug)
 pub enum Undo[T] {
   NewElem(Int32)
   SetElem(Int32, T)
-} derive(Debug)
+}
 
 ///|
 pub type Snapshot = Int32

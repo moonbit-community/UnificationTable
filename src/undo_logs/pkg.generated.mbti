@@ -17,10 +17,11 @@ pub fn[T] setElem(Int32, T) -> Undo[T]
 // Errors
 
 // Types and methods
+#derive(@debug.Debug)
 pub enum Undo[T] {
   NewElem(Int32)
   SetElem(Int32, T)
-} derive(@debug.Debug)
+}
 pub fn[T : Eq] Undo::equal(Self[T], Self[T]) -> Bool
 pub fn[T : Eq] Undo::not_equal(Self[T], Self[T]) -> Bool
 pub fn[T : Show] Undo::output(Self[T], &Logger) -> Unit
