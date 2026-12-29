@@ -46,7 +46,8 @@ test "UnificationTable::index" {
 }
 
 ///|
-test "panic UnificationTable::index/out_of_bounds" {
+#panic
+test "UnificationTable::index/out_of_bounds" {
   let table : @unify_table.UnificationTable[Int32] = @unify_table.new(
     capacity=5,
   )
