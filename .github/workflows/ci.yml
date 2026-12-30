@@ -27,6 +27,7 @@ jobs:
         uses: hustcer/setup-moonbit@develop
         with:
           version: ${{ matrix.version }}
+          core-version: ${{ matrix.version }}
 
       - name: Check Moonbit Version
         run: |
